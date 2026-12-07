@@ -1,9 +1,9 @@
 {
-  "versionCode": 234,
-  "versionName": "0.22.29-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.29-poc/v0.22.29-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110507698,
-  "sha256": "58d50c2fc2e3eb6c2c212c9f6ca024427a300821b00d6942bbcbe2b4b6645a8f",
+  "versionCode": 235,
+  "versionName": "0.22.30-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.30-poc/v0.22.30-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110508782,
+  "sha256": "d6f9a93ae0d8259f13c623d4872dd69513916d3f674030de734459a60b0078dd",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016"
