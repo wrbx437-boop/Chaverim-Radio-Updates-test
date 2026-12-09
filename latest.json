@@ -1,9 +1,9 @@
 {
-  "versionCode": 248,
-  "versionName": "0.22.39-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.39-poc/v0.22.39-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110722546,
-  "sha256": "16f12f29515bc8632ea4dba98ca58dc4a74900f4ca89bdc60276136d5f506eb1",
+  "versionCode": 249,
+  "versionName": "0.22.40-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.40-poc/v0.22.40-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110724094,
+  "sha256": "ca03a02439f3d5d6ed6d25931da593bb68c9df46c590ae0092e2edbf92bd5f1f",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "Check for updates is now in the 3-dot menu (no longer in Options).\n\"Update received\" is spoken louder, so you hear it even if the radio is low or muted."
+  "notes": "Leaving Urgent only (key 1, SET STATUS Available, or a push-to-talk press) now puts you back on the channel you were on, or channel 01 if you were on Urgent/Calls."
 }
