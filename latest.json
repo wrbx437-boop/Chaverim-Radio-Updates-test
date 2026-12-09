@@ -1,9 +1,9 @@
 {
-  "versionCode": 242,
-  "versionName": "0.22.35-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.35-poc/v0.22.35-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110721126,
-  "sha256": "0744a84d90acb0bfaa9b659e834850d00d2e234bec08fe06da5348925303d312",
+  "versionCode": 243,
+  "versionName": "0.22.36-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.36-poc/v0.22.36-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110721530,
+  "sha256": "7672987a397246096348be0d991e44e995cecb574097c17339ce130c2d241efb",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "Check for updates now says you are up to date when nothing is new.\nTest builds are always on; the switch is gone.\nSET STATUS has Available and Urgent only, same as keypad 1 and 2."
+  "notes": "No REGULAR/URGENT tone buttons on the Dispatch Bot channel, and keypad 4/6 do nothing there."
 }
