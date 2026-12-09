@@ -1,9 +1,9 @@
 {
-  "versionCode": 253,
-  "versionName": "0.22.44-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.44-poc/v0.22.44-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110727638,
-  "sha256": "4a311462d31634b5d133fe1f666f5708f01a221ee38c677085d07d6b2953692e",
+  "versionCode": 254,
+  "versionName": "0.22.45-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.45-poc/v0.22.45-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110732382,
+  "sha256": "0f8f9c72f3ef049ff79ef8ff5ae08960fa860985d644872c2ca2c8cf584949ec",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "If this login is opened on another device, the radio now stops signing in again and says \"Signed in on another device\". It tries once more after 10 minutes. Tap Connect to sign in any time."
+  "notes": "New History screen for each channel: the last 3 days of voice messages, newest first, tap one to play it, with the Zello text under it when available. Open it from the channel menu (or the History button on full-size phones)."
 }
