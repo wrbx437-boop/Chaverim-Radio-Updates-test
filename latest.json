@@ -1,9 +1,9 @@
 {
-  "versionCode": 243,
-  "versionName": "0.22.36-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.36-poc/v0.22.36-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110721530,
-  "sha256": "7672987a397246096348be0d991e44e995cecb574097c17339ce130c2d241efb",
+  "versionCode": 244,
+  "versionName": "0.22.37-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.37-poc/v0.22.37-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110721922,
+  "sha256": "65638150f1fe7646a645eb383cf4836118f40b726a8840c4df3d9b2cff5d711c",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "No REGULAR/URGENT tone buttons on the Dispatch Bot channel, and keypad 4/6 do nothing there."
+  "notes": "Pressing push-to-talk while in Urgent only now switches back to Available (it does not transmit that press)."
 }
