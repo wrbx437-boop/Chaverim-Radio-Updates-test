@@ -1,9 +1,9 @@
 {
-  "versionCode": 252,
-  "versionName": "0.22.43-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.43-poc/v0.22.43-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110725954,
-  "sha256": "73d66cb43fc1833a06fbc636074e413c5bcd441dc292a1d6f4a1a230671137c9",
+  "versionCode": 253,
+  "versionName": "0.22.44-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.44-poc/v0.22.44-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110727638,
+  "sha256": "4a311462d31634b5d133fe1f666f5708f01a221ee38c677085d07d6b2953692e",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "Automatic sign-in now backs off (5, 15, 60 seconds) and stops after 5 tries, so two devices on one login no longer fight forever. Tap Connect to sign in again."
+  "notes": "If this login is opened on another device, the radio now stops signing in again and says \"Signed in on another device\". It tries once more after 10 minutes. Tap Connect to sign in any time."
 }
