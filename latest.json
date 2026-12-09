@@ -1,12 +1,12 @@
 {
-  "versionCode": 239,
-  "versionName": "0.22.33-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.33-poc/v0.22.33-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110719106,
-  "sha256": "25b2bdc5276ae7e33156759a7e15977797bf6e63df88afa1b3229503977412f4",
+  "versionCode": 240,
+  "versionName": "0.22.34-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.34-poc/v0.22.34-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110721634,
+  "sha256": "334f3f70d42228f4a9a4432e98b9bd983acd40b2a724cc030678793d6f59f782",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016"
   ],
-  "notes": "Keypad 1 = Available and 2 = Urgent only now work from every screen (they still type digits while the on-screen keyboard is open).\nQuiet notification when an update is waiting.\nThis box now shows what's new."
+  "notes": "SET STATUS now has Available and Urgent only, same as keypad 1 and 2."
 }
