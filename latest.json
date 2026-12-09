@@ -1,12 +1,23 @@
 {
-  "versionCode": 240,
-  "versionName": "0.22.34-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.34-poc/v0.22.34-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110721634,
-  "sha256": "334f3f70d42228f4a9a4432e98b9bd983acd40b2a724cc030678793d6f59f782",
+  "versionCode": 242,
+  "versionName": "0.22.35-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.35-poc/v0.22.35-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110721126,
+  "sha256": "0744a84d90acb0bfaa9b659e834850d00d2e234bec08fe06da5348925303d312",
   "radios": [
     "7a1bdb1a01ad",
-    "d8d61eced016"
+    "d8d61eced016",
+    "5d8699ac0097",
+    "2ce6ac5f2f6f",
+    "0ef511d9a3ab",
+    "afbc340d0a33",
+    "dc83fe0d19f3",
+    "9a44b7145746",
+    "fe3cf2418c0b",
+    "1a9c8923afe0",
+    "29f758f2c993",
+    "8ceb83f07845",
+    "72dc6c9100a7"
   ],
-  "notes": "SET STATUS now has Available and Urgent only, same as keypad 1 and 2."
+  "notes": "Check for updates now says you are up to date when nothing is new.\nTest builds are always on; the switch is gone.\nSET STATUS has Available and Urgent only, same as keypad 1 and 2."
 }
