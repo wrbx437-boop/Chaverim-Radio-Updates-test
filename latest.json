@@ -1,9 +1,9 @@
 {
-  "versionCode": 244,
-  "versionName": "0.22.37-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.37-poc/v0.22.37-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110721922,
-  "sha256": "65638150f1fe7646a645eb383cf4836118f40b726a8840c4df3d9b2cff5d711c",
+  "versionCode": 246,
+  "versionName": "0.22.38-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.38-poc/v0.22.38-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110721954,
+  "sha256": "ff819783581f72d6dbb98bdee89d31f915607624f6cb1e3a35acebe708e3d872",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "Pressing push-to-talk while in Urgent only now switches back to Available (it does not transmit that press)."
+  "notes": "The radio now says \"Update received\" out loud, once per new build, when it finds an update (not while someone is talking or receiving)."
 }
