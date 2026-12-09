@@ -1,9 +1,9 @@
 {
-  "versionCode": 246,
-  "versionName": "0.22.38-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.38-poc/v0.22.38-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110721954,
-  "sha256": "ff819783581f72d6dbb98bdee89d31f915607624f6cb1e3a35acebe708e3d872",
+  "versionCode": 248,
+  "versionName": "0.22.39-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.39-poc/v0.22.39-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110722546,
+  "sha256": "16f12f29515bc8632ea4dba98ca58dc4a74900f4ca89bdc60276136d5f506eb1",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "The radio now says \"Update received\" out loud, once per new build, when it finds an update (not while someone is talking or receiving)."
+  "notes": "Check for updates is now in the 3-dot menu (no longer in Options).\n\"Update received\" is spoken louder, so you hear it even if the radio is low or muted."
 }
