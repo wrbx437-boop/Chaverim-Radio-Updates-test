@@ -1,9 +1,9 @@
 {
-  "versionCode": 249,
-  "versionName": "0.22.40-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.40-poc/v0.22.40-poc-Chaverim-Radio.apk",
+  "versionCode": 250,
+  "versionName": "0.22.41-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.41-poc/v0.22.41-poc-Chaverim-Radio.apk",
   "sizeBytes": 110724094,
-  "sha256": "ca03a02439f3d5d6ed6d25931da593bb68c9df46c590ae0092e2edbf92bd5f1f",
+  "sha256": "3eabd6d5214614b2bf67aaa47012222d4c8abebec8e36321d750e07d743035d9",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "Leaving Urgent only (key 1, SET STATUS Available, or a push-to-talk press) now puts you back on the channel you were on, or channel 01 if you were on Urgent/Calls."
+  "notes": "The \"Update received\" announcement now raises the volume to a lower minimum (35% instead of 70%) if the radio is quieter."
 }
