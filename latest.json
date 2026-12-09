@@ -1,9 +1,9 @@
 {
-  "versionCode": 250,
-  "versionName": "0.22.41-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.41-poc/v0.22.41-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110724094,
-  "sha256": "3eabd6d5214614b2bf67aaa47012222d4c8abebec8e36321d750e07d743035d9",
+  "versionCode": 251,
+  "versionName": "0.22.42-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.42-poc/v0.22.42-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110724870,
+  "sha256": "bd3995ec05e170893c30247d3b211fd6cf8cf15bdb02a729db435f811724e205",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "The \"Update received\" announcement now raises the volume to a lower minimum (35% instead of 70%) if the radio is quieter."
+  "notes": "Automatic sign-in now waits until the radio engine is ready and retries quietly (about 5 times), so no error pops up at start. Connect still works as before."
 }
