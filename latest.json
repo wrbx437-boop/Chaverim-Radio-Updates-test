@@ -1,9 +1,9 @@
 {
-  "versionCode": 254,
-  "versionName": "0.22.45-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.45-poc/v0.22.45-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110732382,
-  "sha256": "0f8f9c72f3ef049ff79ef8ff5ae08960fa860985d644872c2ca2c8cf584949ec",
+  "versionCode": 301,
+  "versionName": "0.22.47-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.47-poc/v0.22.47-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110743622,
+  "sha256": "038729b090931ac962a5782707526b73f8e6e9e08e47c6d0940c781bf87618af",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "New History screen for each channel: the last 3 days of voice messages, newest first, tap one to play it, with the Zello text under it when available. Open it from the channel menu (or the History button on full-size phones)."
+  "notes": "Updates now come from a new address (nothing for you to do). Also: on the S380, if pressing the big PTT pulls Chaverim Radio over another app, the radio steps back out of the way, and there is an optional Group mode in Options (off by default)."
 }
