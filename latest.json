@@ -1,9 +1,9 @@
 {
-  "versionCode": 301,
-  "versionName": "0.22.47-poc",
-  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.47-poc/v0.22.47-poc-Chaverim-Radio.apk",
-  "sizeBytes": 110743622,
-  "sha256": "038729b090931ac962a5782707526b73f8e6e9e08e47c6d0940c781bf87618af",
+  "versionCode": 302,
+  "versionName": "0.22.48-poc",
+  "url": "https://github.com/wrbx437-boop/Chaverim-Radio-Updates-test/releases/download/v0.22.48-poc/v0.22.48-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110743530,
+  "sha256": "a3c9beec13e89e1d1fc76c89bb25faff1891d2bff31f7e2d0b1366dbd9173289",
   "radios": [
     "7a1bdb1a01ad",
     "d8d61eced016",
@@ -19,5 +19,5 @@
     "8ceb83f07845",
     "72dc6c9100a7"
   ],
-  "notes": "Updates now come from a new address (nothing for you to do). Also: on the S380, if pressing the big PTT pulls Chaverim Radio over another app, the radio steps back out of the way, and there is an optional Group mode in Options (off by default)."
+  "notes": "REGULAR and URGENT channel alerts, including alerts sent with the hardware key, now go only to radios connected to that channel. Radios with the channel off will not receive those alerts."
 }
